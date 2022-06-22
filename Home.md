@@ -1,10 +1,5 @@
 # Wontfix
 ## Markdownの仕様
-### URL内の`__`が壊れる (`**`等も同様)
-https://talk.commonmark.org/t/markup-collision-with-underscores-in-link-texts/1016  
-[markdown-it/markdown-it#588](https://github.com/markdown-it/markdown-it/issues/588)  
-[markdown-it/markdown-it#580](https://github.com/markdown-it/markdown-it/pull/580)  
-
 ### `**`/`==`/`!!`内に`(`を含む特定の場合に太字/marker/spoilerにならない
 ```
 a**(a**  **内に`(`、任意の文字(一文字以上)の順に文字があり、**の前に任意の文字(一文字以上)がある場合
